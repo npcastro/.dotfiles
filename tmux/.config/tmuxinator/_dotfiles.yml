@@ -7,3 +7,10 @@ windows:
   - editor:
       panes:
         - nvim
+  - terminal:
+  - lazygit:
+      panes:
+        - lazygit
+  - opencode:
+      panes:
+        opencode2

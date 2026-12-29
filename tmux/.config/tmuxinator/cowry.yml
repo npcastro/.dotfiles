@@ -1,7 +1,7 @@
 # /Users/npcastro/.config/tmuxinator/cowry.yml
 
 name: cowry
-root: ~/workspace/fintoc/cowry
+root: ~/workspace/fintoc/<%= @settings["worktree"] || 'cowry' %>
 
 windows:
   - editor:
@@ -19,3 +19,6 @@ windows:
   - lazygit:
       panes:
         - lazygit
+  - opencode:
+      panes:
+        opencode2

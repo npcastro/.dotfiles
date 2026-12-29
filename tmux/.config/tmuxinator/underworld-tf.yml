@@ -16,4 +16,4 @@ windows:
         - lazygit
   - claude:
       panes:
-        - claude
+        - opencode2

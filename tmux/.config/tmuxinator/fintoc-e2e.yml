@@ -1,0 +1,19 @@
+# /Users/nicolascastro/.config/tmuxinator/fintoc-e2e.yml
+
+name: fintoc-e2e
+root: ~/workspace/fintoc/<%= @settings["worktree"] || 'fintoc-e2e' %>
+
+on_project_start: doppler setup -c dev --no-interactive
+
+windows:
+  - editor:
+      panes:
+        - nvim
+  - server:
+  - terminal:
+  - lazygit:
+      panes:
+        - lazygit
+  - opencode:
+      panes:
+        opencode2

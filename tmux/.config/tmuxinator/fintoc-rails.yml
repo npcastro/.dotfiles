@@ -13,7 +13,7 @@ windows:
       layout: even-vertical
       panes:
         - webserver:
-          - doppler run -- rails s
+          - echo "doppler run -- rails s"
         - sidekiq:
           - echo "drbe -- sidekiq -C config/sidekiq/_dev.yml"
   - terminal:
