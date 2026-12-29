@@ -1,4 +1,5 @@
 font-size = 18
 theme = Gruvbox Dark Hard
+font-family = Iosevka Nerd Font Mono
 # macos-option-as-alt = true
-# font-feature = -calt
+font-feature = -calt
