@@ -7,6 +7,7 @@
 
 [core]
   editor = nvim
+	hooksPath = /Users/nicolascastro/.config/githooks/hooks
 
 [diff]
   algorithm = histogram
@@ -34,3 +35,5 @@
 [user]
   name = Nicolás Pablo Castro Leal
   email = npcastrol@gmail.com
+[url "git@github.com:"]
+	insteadOf = https://github.com/
